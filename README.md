@@ -42,6 +42,16 @@ Read https://phonebox.dev/setup.md and set me up with Phonebox from here: get me
 
 Or create a key in the [console](https://phonebox.dev/app) and `export PHONEBOX_API_KEY=pbx_…`.
 
+## Agent skill
+
+The Phonebox skill teaches a coding agent the whole workflow: onboarding, creating and parking phones, reading the screen, acting on it and installing apps. Install it with [skills](https://skills.sh):
+
+```bash
+npx skills add combined-ai/phonebox-android-mcp
+```
+
+Or point your agent at [`skills/phonebox/SKILL.md`](skills/phonebox/SKILL.md). The same file is served at https://phonebox.dev/skills/phonebox/SKILL.md.
+
 ## Connect your client
 
 **Claude Code** — run the command at the top, or commit this repo's [`.mcp.json`](.mcp.json). It reads the key from each person's environment:
